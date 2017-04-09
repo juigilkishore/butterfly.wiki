@@ -4,7 +4,7 @@
 
 ## Software design
 
-![architecture-first-draft](file:///home/juigil/Downloads/Butterfly%20design.png)
+![architecture](https://github.com/juigilkishore/butterfly/blob/master/doc/Butterfly-design.png)
 
 
 ## API
