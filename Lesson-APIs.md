@@ -8,8 +8,7 @@
 
     `URL: http://localhost:8812/lesson`
 
-    
-    [lesson_get_all_output](https://pastebin.com/Hhn9uqiH)
+    [output](https://pastebin.com/Hhn9uqiH)
 
 2. GET
 
