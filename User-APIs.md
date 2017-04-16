@@ -1,5 +1,3 @@
-# Butterfly APIs
-
 ### User APIs
 1. GET ALL
 
