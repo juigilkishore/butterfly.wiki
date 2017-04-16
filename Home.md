@@ -16,6 +16,8 @@
 4. *PUT*      **/user/<user_id>**     Edits user <user_id>'s details
 5. *DELETE*   **/user/<user_id>**     Delete user <user_id>
 
+[User APIs](https://github.com/juigilkishore/butterfly/wiki/User-APIs#user-apis)
+
 ##### Lesson APIs
 
 1. *GET*      **/lesson**                 Retrieves all lesson details
