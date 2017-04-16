@@ -8,15 +8,14 @@
 
 
 ## API
-##### User APIs
+
+##### User APIs [click here](https://github.com/juigilkishore/butterfly/wiki/User-APIs#user-apis)
 
 1. *GET*      **/user**               Retrieves all user details
 2. *GET*      **/user/<user_id>**     Retrieves user <user_id>'s details
 3. *POST*     **/user**               Creates a user
 4. *PUT*      **/user/<user_id>**     Edits user <user_id>'s details
 5. *DELETE*   **/user/<user_id>**     Delete user <user_id>
-
-[User APIs](https://github.com/juigilkishore/butterfly/wiki/User-APIs#user-apis)
 
 ##### Lesson APIs
 
